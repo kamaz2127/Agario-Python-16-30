@@ -5,7 +5,7 @@ class ConnectWindow(CTk):
         super().__init__()
 
         self.name = "Player"
-        self.host = "192.168.0.152" 
+        self.host = "127.0.0.1" 
         self.port = 8081
         self.connected = False  
 
@@ -17,7 +17,7 @@ class ConnectWindow(CTk):
         self.name_entry = CTkEntry(self, placeholder_text='Нікнейм')
         self.name_entry.pack(pady=10, padx=20, fill='x')
 
-        self.host_entry = CTkEntry(self, placeholder_text='IP (напр. 192.168.0.152)')
+        self.host_entry = CTkEntry(self, placeholder_text='IP (напр. 127.0.0.1)')
         self.host_entry.insert(0, '127.0.0.1')
         self.host_entry.pack(pady=10, padx=20, fill='x')
 
